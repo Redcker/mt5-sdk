@@ -24,8 +24,8 @@ SOFTWARE.
 
 2. Prebuilt Native Binaries (Proprietary License)
 
-All prebuilt native libraries distributed through GitHub Releases or mtsdk.dev
-(including `mt_windows_amd64.dll`, `libmt_linux_amd64.so`, and associated C
+All prebuilt native libraries distributed through mtsdk.dev
+(including `mt_windows_amd64.dll`, `mt_linux_amd64.so`, and associated C
 header files) are proprietary software. All rights reserved.
 
 - Trial Edition binaries are licensed solely for non-production evaluation and

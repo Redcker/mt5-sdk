@@ -10,3 +10,10 @@ Cargo.lock
 node_modules/
 build/
 .DS_Store
+/sdk-dist/
+/local/
+*.dll
+*.so
+*.dylib
+*.exe
+/examples/go/mt5-trial
