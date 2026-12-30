@@ -5,7 +5,7 @@
 **Direct native protocol SDK for MetaTrader 4 & MetaTrader 5** — no `terminal64.exe`, no Wine, no remote desktop. Ship a single C ABI shared library (`mt_windows_amd64.dll` / `libmt_linux_amd64.so`) and call it from **Python, C#, Rust, C++, Go, Node.js, or Java**.
 
 - **Website & API Keys**: [https://mtsdk.dev](https://mtsdk.dev)
-- **Download Trial Binaries**: [GitHub Releases](https://github.com/Caedrin/mt5-sdk/releases/latest)
+- **Download Trial Binaries**: [GitHub Releases](https://github.com/Redcker/mt5-sdk/releases/latest)
 
 ---
 
@@ -35,7 +35,7 @@
 
 ## Quick Start (3 Minutes)
 
-1. Download the latest trial archive (`mt-sdk-<version>-trial.zip`) from [Releases](https://github.com/Caedrin/mt5-sdk/releases/latest) and extract it (or place the `lib/` folder next to `examples/`).
+1. Download the latest trial archive (`mt-sdk-<version>-trial.zip`) from [Releases](https://github.com/Redcker/mt5-sdk/releases/latest) and extract it (or place the `lib/` folder next to `examples/`).
 2. Obtain a free Trial API key at [https://mtsdk.dev](https://mtsdk.dev).
 3. Open any example under `examples/` and fill in the configuration block at the top (`MT_SERVER`, `MT_LOGIN`, `MT_PASSWORD`, `MT_API_KEY`; `MT_SYMBOL` defaults to `"BTCUSD"`):
 
@@ -64,7 +64,7 @@
 
 Looking for a pure Go, open-source client that connects to MetaTrader 5 via WebTerminal?
 
-- **[mt5api-go](https://github.com/Caedrin/mt5api-go)** (Apache-2.0) — An unofficial pure Go client for MT5 WebTerminal over WebSocket (no desktop terminal or DLL required). Choose `mt5api-go` if you want a pure Go module over WebTerminal; choose **MT SDK** (this repository) when you need native TCP protocol connections for both MT4 & MT5, lower latency, higher stability, or multi-language C ABI bindings.
+- **[mt5api-go](https://github.com/Redcker/mt5api-go)** (Apache-2.0) — An unofficial pure Go client for MT5 WebTerminal over WebSocket (no desktop terminal or DLL required). Choose `mt5api-go` if you want a pure Go module over WebTerminal; choose **MT SDK** (this repository) when you need native TCP protocol connections for both MT4 & MT5, lower latency, higher stability, or multi-language C ABI bindings.
 
 ---
 

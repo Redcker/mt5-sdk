@@ -5,7 +5,7 @@
 **直连 MetaTrader 4 & MetaTrader 5 券商节点的原生协议 SDK** —— 无需 `terminal64.exe`、无需 Wine、无需图形桌面。提供统一的 C ABI 动态库（`mt_windows_amd64.dll` / `libmt_linux_amd64.so`），支持 **Python、C#、Rust、C++、Go、Node.js、Java** 直接调用。
 
 - **官网与授权密钥**：[https://mtsdk.dev](https://mtsdk.dev)
-- **下载试用版动态库**：[GitHub Releases](https://github.com/Caedrin/mt5-sdk/releases/latest)
+- **下载试用版动态库**：[GitHub Releases](https://github.com/Redcker/mt5-sdk/releases/latest)
 
 ---
 
@@ -35,7 +35,7 @@
 
 ## 3 分钟快速上手
 
-1. 前往 [Releases](https://github.com/Caedrin/mt5-sdk/releases/latest) 下载最新版试用包（`mt-sdk-<version>-trial.zip`）并解压（或将 `lib/` 目录放到 `examples/` 同级）。
+1. 前往 [Releases](https://github.com/Redcker/mt5-sdk/releases/latest) 下载最新版试用包（`mt-sdk-<version>-trial.zip`）并解压（或将 `lib/` 目录放到 `examples/` 同级）。
 2. 前往 [https://mtsdk.dev](https://mtsdk.dev) 获取试用版 API Key。
 3. 打开 `examples/` 下任意语言示例，在顶部填入 `MT_SERVER`、`MT_LOGIN`、`MT_PASSWORD` 和 `MT_API_KEY`（`MT_SYMBOL` 默认为 `"BTCUSD"`）：
 
@@ -64,7 +64,7 @@
 
 如果你正在寻找基于 Go 语言的开源 MT5 WebTerminal 客户端：
 
-- **[mt5api-go](https://github.com/Caedrin/mt5api-go)**（Apache-2.0 协议）—— 非官方纯 Go 实现的 MetaTrader 5 WebTerminal 客户端，通过 WebSocket 连接，无需桌面终端或动态库。如果你只需要纯 Go 模块通过 WebTerminal 接入 MT5，可以选用 `mt5api-go`；如果你需要原生 TCP 协议直连、同时支持 MT4 与 MT5、更低延迟与更高连接稳定性，或多语言 C ABI 绑定，推荐使用本仓库的 **MT SDK**。
+- **[mt5api-go](https://github.com/Redcker/mt5api-go)**（Apache-2.0 协议）—— 非官方纯 Go 实现的 MetaTrader 5 WebTerminal 客户端，通过 WebSocket 连接，无需桌面终端或动态库。如果你只需要纯 Go 模块通过 WebTerminal 接入 MT5，可以选用 `mt5api-go`；如果你需要原生 TCP 协议直连、同时支持 MT4 与 MT5、更低延迟与更高连接稳定性，或多语言 C ABI 绑定，推荐使用本仓库的 **MT SDK**。
 
 ---
 
